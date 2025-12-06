@@ -1,4 +1,4 @@
-# The Cleaner — Documentation
+# The Cleaner - Documentation
 
 Bienvenue dans la documentation officielle de **The Cleaner**.
 Ce wiki a pour objectif d’expliquer en détail le fonctionnement du logiciel, ses fonctionnalités, ainsi que les différentes commandes Windows utilisées en arrière-plan.
